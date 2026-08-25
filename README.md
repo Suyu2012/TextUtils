@@ -168,23 +168,8 @@ Some features that could be added in future versions include:
 * User authentication and personalized history
 * REST API for text-processing operations
 
-## 📸 Screenshots
 
-Add screenshots of the application here.
 
-Example:
-
-```text
-screenshots/
-├── home.png
-├── uppercase.png
-└── text-analysis.png
-```
-
-You can then display them in the README using:
-
-```markdown
-![TextUtils Home Page](screenshots/home.png)
 ```
 
 ## 📌 Project Status
